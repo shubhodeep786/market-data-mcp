@@ -1,0 +1,11 @@
+# Used to choose the threshold. topic: null means the filings cannot answer it.
+- ["How much revenue was reported?", revenue]
+- ["What risks are there with suppliers?", supply chain risk]
+- ["Were there any cyber attacks?", cybersecurity]
+- ["How much debt does the company carry?", debt and liquidity]
+- ["Is the company being sued?", litigation]
+- ["What is the weather like today?", null]
+- ["Give me a recipe for tomato soup.", null]
+- ["Who won the football world cup?", null]
+- ["How do I reset my password?", null]
+- ["What is the capital of France?", null]
