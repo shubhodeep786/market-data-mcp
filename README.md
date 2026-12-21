@@ -59,7 +59,7 @@ The threshold (0.56) is halfway between the two score groups of a separate calib
 - Filings are short template sentences in five topics, far easier than real 10-K documents.
 - No EDGAR loader. No authentication; stdio only.
 - Portfolio tools read every price of every holding; a date filter in SQL would make them faster.
-- The CI workflow has never run, and nothing has been tested on Python 3.12.
+- CI runs lint and tests on Python 3.12; the measured results above come from Python 3.14.
 
 ## Database migrations
 Flyway (run through Docker) applies `sql/migrations/`. Set `ADMIN_DATABASE_URL`, then `make migrate`. Tests apply the
